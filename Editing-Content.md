@@ -1,5 +1,4 @@
-If you want to change a page on the site, navigate through the [[directory layout]]
-to the file containing the content for that page.  Just above the page content,
+If you want to change a page on the site, go to the corresponding page in this repository.  Just above the page content,
 you’ll see a bar with a light gray background.  On the right side of that bar
 are “Raw”, “Blame”, and “History” buttons.  To the right of those buttons is a
 pencil icon.  Click on the pencil icon to edit the page.
@@ -26,30 +25,16 @@ on a page, or a PDF file that vill be referenced by a page — navigate to the
 directory that it belongs in, and click on the “Upload files” button near the
 top right.
 
-**In all of these cases,** your changes will be applied immediately to the
-“sandbox” site at [new.scholacantorum.org](https://new.scholacantorum.org).
-You should visit that site to be sure your changes work as you intend.  The
-sandbox site looks exactly like the production site except for the pink banner
-at the top.  Note that ticket purchases, donations, etc. on the sandbox site are
-fake; they don't actually charge any card.
-
-After testing your changes on the sandbox site, you can publish them to the
-production site ([scholacantorum.org](https://scholacantorum.org)) by entering
-your publish password and clicking the “Publish” button in the pink bar.  (If
-you don’t have a publish password, have someone who does have one review your
-changes and publish them for you.)
-
 ## Page Formatting
 
-Most pages of the site are written in Markdown format, which is plain English
-with some simple formatting rules:
+Most pages of the site have an `.md` extension, which means they are written in Markdown format.
+This is plain English with some simple formatting rules:
 
 * `*word*` gives an italicized *word*
 * `**word**` gives a bold-face **word**
 * `# Heading` gives a page heading
 * `## Heading` gives a second-level heading (etc.)
 * `[Hyperlink text](url)` gives a hyperlink to the URL
-* `![image name](image-filename)` embeds an image
 * `---` (three or more hyphens) gives a horizontal line
 * Paragraphs are separated by blank lines
 
