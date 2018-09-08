@@ -21,3 +21,17 @@ Edit the `description` and possibly `ogdesc` metadata in the `«pagedir»/index.
 ## Task: Change the text of the page, as it appears on the page
 
 Edit the text in the `«pagedir»/index.md` file.
+
+## Task: Add an image to the page
+
+First, upload the image file into the `«pagedir»` directory.
+
+Then, add an `{{% imgfloatleft «filename» «title» %}}` tag to the article where you want the image to appear.
+
+⚠️ It may seem tempting to put a raw HTML `<img>` tag into the article, but please don’t.  Images in such tags don’t benefit from any caching, so they slow down page loads.
+
+# Task: Add an attachment to an article
+
+First, upload the attachment file into the `«pagedir»` directory.
+
+Then, add a link to it from the article, using the syntax `[text of link](«filename»)`.  If you need to ensure that the attachment opens in a new window, you'll need to use raw HTML: `<a href="«filename»" target="_blank" rel="noopener">text of link</a>`.
