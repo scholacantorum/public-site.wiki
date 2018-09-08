@@ -4,7 +4,7 @@ This site describes how to maintain the **content** of the Schola Cantorum web s
 
 All changes to the web site content follow the same flow:
 
-1.  Make the desired changes in this repository, as described below.
+1.  Make the desired changes in this repository, as described below.  See [[Editing Content]] if you’re new to Github or Markdown.
 2.  Test out the changes on the **sandbox** site, [new.scholacantorum.org](https://new.scholacantorum.org/).
 3.  Tell the sandbox site to “Publish Sandbox to Production”.
 
