@@ -72,7 +72,7 @@ The home page comprises a main article and a set of sidebar articles.  `home/ind
 The `concerts` and `events` directories have a subdirectory for each concert or event to be displayed.  Each concert or event subdirectory needs, at minimum:
   * An `index.md` file, with text for the concert/event page, and [[metadata]] for the concert/event
   * An `image.png` or `image.jpg` file, with an image for the concert/event.  It should be square in shape and at least 300px on a side; 600px is better; more than that is unnecessary but not harmful.
-  * One or more `seating*.md` files, with ticket purchase text and [[metadata]] for each seating of the concert/event.  Note that the styling of the site assumes a maximum of two seatings per concert and one per event; if there are more, they will be presented but the styling may need adjustment.
+  * One or more `seating*.md` files, with [[metadata]] describing the date, time, and place of the seating, and text describing how to purchase tickets for it.  This could be “Tickets aren’t available yet”, or a link to another site, or a [[special code|Special Codes]] for ticket purchase on our own site.  Note that the styling of the site assumes a maximum of two seatings per concert and one per event; if there are more, they will be presented but the styling may need adjustment.
   * A `summary.md` file, with summary text about the concert/event to display on the “Concerts” or “Events” index page.
 
 A concert or event subdirectory may also contain a [[social media image|Social Media Images]] file (`ovimg.png`), and any other assets used by the page.
