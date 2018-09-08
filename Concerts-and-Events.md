@@ -22,6 +22,11 @@ Edit the `/concerts/«concertname»/summary.md` file.
 
 Edit the `/concerts/«concertname»/index.md` file.
 
+Note the following [[special codes]] that are used in these files:
+
+* `{{% sponsor %}} «name» {{% /sponsor %}}` displays `«name»` as the sponsor of the concert, with appropriate formatting.  (`sponsors`, plural, also works.)
+* `{{% youthnote %}}` displays the usual note about students under 25 getting in free, with appropriate formatting.
+
 ## Task: Change the text of a concert that appears in Google search results, Facebook links, etc.
 
 Edit the `description` and possibly `ogdesc` [[metadata]] in the `/concerts/«concertname»/index.md` file.
