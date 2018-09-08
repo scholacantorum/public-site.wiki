@@ -13,6 +13,7 @@ For step-by-step instructions, choose one of the following:
 [[Changing the Home Page|The Home Page]]  
 [[Changing Concert and Event Listings|Concerts and Events]]  
 [[Changing “About” and “Leadership” Pages|Structured Pages]]  
-[[Changing Other Pages|Regular Pages]]
+[[Changing Other Pages|Regular Pages]]  
+[[Processing Orders]]
 
 If you have any questions, please contact Steve Roth.
