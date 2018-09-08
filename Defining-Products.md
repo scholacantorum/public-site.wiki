@@ -81,3 +81,7 @@ Repeat step 1, but in live mode instead of test mode.  Make sure to create
 everything exactly the same way.
 
 ## Step 5: Publish the sandbox to production.
+
+Publish the sandbox to production in the usual way.
+
+⚠️ If you need to change the product or SKU parameters later, you can change them in Stripe.  But make sure you make *some* change to the site afterward, and republish.  It doesn't matter what change you make, but the site won't be rebuilt with the Stripe changes until you do.
