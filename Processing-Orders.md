@@ -67,3 +67,20 @@ altogether.  As a result, the spreadsheet always reflect the current state and c
 be used to generate will-call lists and such.  If the history of an order is
 needed, it’s all available in the Stripe dashboard.
 
+## Changing or stopping recurring monthly donations
+
+To make any changes to a recurring monthly donation:
+
+1.  Go to the Stripe Dashboard.
+2.  Using the search box at the top, search for the order number of one of the monthly donations for the customer.
+3.  In the search results, click the link to go to that order page.
+4.  On the order page, click the link near the top right to go to the charge page.
+5.  On the charge page, scroll down to the Connections section, and click on the link to go to the customer page.
+6.  On the customer page, scroll down to the Metadata section.  You should see "monthly-donation" entries in it.
+7.  Click on the Edit button at the right to make changes.
+
+The metadata entry called "monthly-donation-amount" controls how much the customer is charged each month.  Change it as needed.
+
+The metadata entry called "monthly-donation-count" controls how many times (i.e., how many months) the customer will be charged.  An entry of "-1" means to keep charging forever.  To shorten the sequence, reduce this number.  To lengthen the sequence, raise this number.  To stop recurring donations altogether, remove this metadata entry by clicking on the trash can at the right.
+
+To refund a donation, first stop the recurring donations as described above.  Then refund the donation order in the usual way, described above.  Note:  if you don't stop the recurring donations before refunding, the customer will be charged again the next day.
