@@ -1,7 +1,8 @@
-If you want to change a page on the site, go to the corresponding page in this repository.  Just above the page content,
-you’ll see a bar with a light gray background.  On the right side of that bar
-are “Raw”, “Blame”, and “History” buttons.  To the right of those buttons is a
-pencil icon.  Click on the pencil icon to edit the page.
+If you want to change a page on the site, go to the corresponding page in this
+repository.  Just above the page content, you’ll see a bar with a light gray
+background.  On the right side of that bar are “Raw”, “Blame”, and “History”
+buttons.  To the right of those buttons is a pencil icon.  Click on the pencil
+icon to edit the page.
 
 While editing the page, you can click on the “Preview changes” tab to see what
 your changes look like after formatting.  Click on the “Edit file” tab to
@@ -27,8 +28,8 @@ top right.
 
 ## Page Formatting
 
-Most pages of the site have an `.md` extension, which means they are written in Markdown format.
-This is plain English with some simple formatting rules:
+Most pages of the site have an `.md` extension, which means they are written in
+Markdown format.  This is plain English with some simple formatting rules:
 
 * `*word*` gives an italicized *word*
 * `**word**` gives a bold-face **word**
@@ -38,5 +39,7 @@ This is plain English with some simple formatting rules:
 * `---` (three or more hyphens) gives a horizontal line
 * Paragraphs are separated by blank lines
 
-Here's a [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) with lots of other things you can do in Markdown.  And, if you’re familiar with HTML, you can also put raw HTML into the file.  Keep
-that to a minimum, though; it will will be hard for others to maintain.
+Here's a [cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+with lots of other things you can do in Markdown.  And, if you’re familiar with
+HTML, you can also put raw HTML into the file.  Keep that to a minimum, though;
+it will will be hard for others to maintain.

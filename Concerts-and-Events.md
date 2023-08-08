@@ -29,33 +29,54 @@ Note the following [[special codes]] that are used in these files:
 
 ## Task: Change the text of a concert that appears in Google search results, Facebook links, etc.
 
-Edit the `description` and possibly `ogdesc` [[metadata]] in the `/concerts/«concertname»/index.md` file.
+Edit the `description` and possibly `ogdesc` [[metadata]] in the
+`/concerts/«concertname»/index.md` file.
 
 ## Task: Change the date, time, or location of a concert seating.
 
-Edit the `/concerts/«concertname»/seating*.md` file corresponding to the seating you want to change.
+Edit the `/concerts/«concertname»/seating*.md` file corresponding to the seating
+you want to change.
 
-To change the date or time, edit the `datetime` [[metadata]] setting.  Its value must have the form `YYYY-MM-DD HH:MM:SS`, with the hours given on 24-hour clock.  If the time is not known, the `HH:MM:SS` can be omitted.
+To change the date or time, edit the `datetime` [[metadata]] setting.  Its value
+must have the form `YYYY-MM-DD HH:MM:SS`, with the hours given on 24-hour clock.
+If the time is not known, the `HH:MM:SS` can be omitted.
 
-To change the location, edit the `venue` metadata setting.  Its value must be `fccpa`, `laumc`, `memchu`, or `mvcpa`.  If you need a different venue, ask the site maintainer to add it for you.
+To change the location, edit the `venue` metadata setting.  Its value must be
+one of the known venue codes, such as `fccpa`, `laumc`, `memchu`, or `mvcpa`.
+If you need a different venue, ask the site maintainer to add it for you.
 
 ## Task: Change the ticket handling for a concert seating.
 
-Edit the `/concerts/«concertname»/seating*.md` file corresponding to the seating you want to change, and change the part below the metadata.  You can put anything you want there, but common options are:
+Edit the `/concerts/«concertname»/seating*.md` file corresponding to the seating
+you want to change, and change the part below the metadata.  You can put
+anything you want there, but common options are:
 
-* A text message, like `Tickets are not yet available` or `Online sales have closed; tickets are available at the door`.
+* A text message, like `Tickets are not yet available`.
 * A message with a link, like `Tickets are available from the [MVCPA box office](https://...)`.
-* A `{{% ticketform «product-ID» %}}` tag.  This will show a “Buy Tickets” button, which opens an order form for a ticket purchase.  The `«product-ID»` specifies which ticket is being purchased; see [[Defining Products]] if you don’t have a product ID.
+* A `{{% buy-tickets «product-name» «product-ID»... %}}` tag.  This will show a
+  “Buy Tickets” button, which opens an order form for a ticket purchase.  The
+  `«product-ID»`s specify which ticket(s) can be purchased; get those from the
+  site maintainer.
 
 ## Task: Add or remove a seating of a concert.
 
-Add or remove a `/concerts/«concertname»/seating*.md` file.  At minimum, a newly added file must have a `datetime` [[metadata]] setting as described above.  It should probably have a `venue` setting and some ticket handling text, also as described above.
+Add or remove a `/concerts/«concertname»/seating*.md` file.  At minimum, a newly
+added file must have a `datetime` [[metadata]] setting as described above.  It
+should probably have a `venue` setting and some ticket handling text, also as
+described above.
 
-Every concert must have at least one seating.  The styling of the site assumes it will have no more than two.  If you add more than two seatings, it will work but it may not look right.  (This is one point of difference with events:  the styling of the site assumes that events have only one seating.)
+Every concert must have at least one seating.  The styling of the site assumes
+it will have no more than two.  If you add more than two seatings, it will work
+but it may not look right.  (This is one point of difference with events:  the
+styling of the site assumes that events have only one seating.)
 
 ## Task: Add a new concert
 
-Copy the entire directory for an existing concert, creating a new directory with the name of the new concert.  Modify everything in it following the instructions above.  Also change the `weight` [[metadata]] in the `/concerts/«concertname»/index.md` file to specify where this concert should appear in the ordered list of concerts.
+Copy the entire directory for an existing concert, creating a new directory with
+the name of the new concert.  Modify everything in it following the instructions
+above.  Also change the `weight` [[metadata]] in the
+`/concerts/«concertname»/index.md` file to specify where this concert should
+appear in the ordered list of concerts.
 
 ## Task: Remove a concert
 
